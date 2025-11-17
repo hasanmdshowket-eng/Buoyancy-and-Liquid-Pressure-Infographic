@@ -1,0 +1,403 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Science of Buoyancy: An Infographic</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <style>
+        /* Import Times New Roman font */
+        @import url('https://fonts.googleapis.com/css2?family=Roboto+Slab:wght@400;600;700&family=Tinos:wght@400;700&display=swap');
+        
+        body {
+            /* Using Tinos as a good web-safe alternative that is very close to Times New Roman */
+            font-family: 'Tinos', serif;
+        }
+        
+        /* Apply a more modern, readable font for headings if needed, or keep all as Tinos/Times */
+        h1, h2, h3, h4, h5, h6 {
+             font-family: 'Roboto Slab', serif;
+             font-weight: 700;
+        }
+
+        /* Target the preformatted text blocks */
+        pre {
+            font-family: 'Courier New', Courier, monospace; /* Use a monospace font for code/formulas */
+            font-size: 0.95em;
+        }
+    </style>
+</head>
+<body class="bg-slate-50 text-slate-800">
+
+    <div class="container mx-auto p-4 sm:p-6 md:p-10 max-w-7xl">
+
+        <header class="text-center my-8 md:my-12">
+            <h1 class="text-4xl md:text-6xl font-extrabold text-blue-800 mb-4">The Floating Paradox</h1>
+            <p class="text-xl md:text-2xl text-slate-600 max-w-3xl mx-auto">How can a 10,000-ton steel ship float, while a tiny steel spanner sinks? Let's dive in.</p>
+        </header>
+
+        <main class="space-y-12">
+
+            <!-- Section 1: Pressure -->
+            <section id="pressure" class="bg-white rounded-xl shadow-lg p-6 md:p-8 border-t-4 border-blue-600">
+                <h2 class="text-3xl font-bold text-blue-700 mb-4">1. The World of Liquid Pressure</h2>
+                <p class="text-lg text-slate-600 mb-6">Before we float, we must understand the invisible force in all fluids: pressure. Imagine the weight of all the water above you in a pool. That's liquid pressure. It's not just a downward push—it's exerted in all directions.</p>
+                
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-8 items-center">
+                    <div>
+                        <h3 class="text-2xl font-semibold mb-4">Pressure Increases with Depth</h3>
+                        <p class="text-base text-slate-600 mb-6">The deeper you go, the more fluid is stacked on top of you, and the greater the pressure. This is why dams are built to be much thicker at the bottom than at the top.</p>
+                        <div class="bg-blue-100 rounded-lg p-4 relative h-64 border-2 border-blue-300 overflow-hidden">
+                            <div class="absolute bottom-2 left-2 text-blue-900 font-medium">Bottom (High Pressure)</div>
+                            <div class="absolute top-2 left-2 text-blue-900 font-medium">Surface (Low Pressure)</div>
+                            
+                            <!-- Visual representation of pressure arrows -->
+                            <div class="absolute w-1/4 h-1 bg-blue-600 top-1/4 right-0 flex items-center">
+                                <span class="w-2 h-2 bg-blue-600 rounded-full -ml-1"></span>
+                            </div>
+                            <div class="absolute w-1/2 h-1 bg-blue-700 top-1/2 right-0 flex items-center">
+                                <span class="w-3 h-3 bg-blue-700 rounded-full -ml-1.5"></span>
+                            </div>
+                            <div class="absolute w-3/4 h-1 bg-blue-800 top-3/4 right-0 flex items-center">
+                                <span class="w-4 h-4 bg-blue-800 rounded-full -ml-2"></span>
+                            </div>
+                        </div>
+                        <p class="text-sm text-slate-500 mt-2 text-center">An HTML/CSS diagram showing pressure (lines) increasing with depth.</p>
+                    </div>
+                    <div class="bg-blue-50 rounded-lg p-6 text-center shadow-inner">
+                        <h3 class="text-xl font-semibold text-blue-800 mb-3">The Pressure Equation</h3>
+                        <p class="text-slate-600 mb-4">We can calculate the pressure (P) at any depth (h) in a fluid with density (p).</p>
+                        <div class="p-4 bg-white rounded-lg shadow-sm">
+                            <!-- Simplified formula without LaTeX/MathJax symbols -->
+                            <span class="text-3xl font-bold text-blue-700 tracking-tight" style="font-family: 'Tinos', serif;">P = p &times; g &times; h</span>
+                        </div>
+                        <ul class="text-left text-slate-600 mt-4 space-y-1 text-sm">
+                            <li><span class="font-semibold text-blue-900">P</span> = Pressure (Pascals)</li>
+                            <li><span class="font-semibold text-blue-900" style="font-family: 'Tinos', serif;">p</span> = Fluid Density (kg/m³)</li>
+                            <li><span class="font-semibold text-blue-900">g</span> = Gravity (9.8 m/s²)</li>
+                            <li><span class="font-semibold text-blue-900">h</span> = Depth (m)</li>
+                        </ul>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Section 2: Buoyancy -->
+            <section id="what-is-buoyancy" class="bg-white rounded-xl shadow-lg p-6 md:p-8 border-t-4 border-cyan-600">
+                <h2 class="text-3xl font-bold text-cyan-700 mb-4">2. What is Buoyancy?</h2>
+                <p class="text-lg text-slate-600 mb-6">Buoyancy is the "lifting" force you feel in a pool. It's the net upward push a fluid exerts on any object. This force is a direct result of the pressure we just learned about!</p>
+                <div class="bg-cyan-50 rounded-lg p-6 shadow-inner flex flex-col md:flex-row items-center justify-center gap-8">
+                    <p class="text-slate-600 text-base md:w-1/3">Because pressure is greater at the bottom, the upward push on an object is stronger than the downward push on its top. This creates a net upward force!</p>
+                    <div class="bg-white p-6 rounded-lg shadow-md flex items-center justify-around w-full md:w-1/2">
+                        <div class="text-center">
+                            <span class="text-sm text-cyan-800">Low Pressure</span>
+                            <span class="text-2xl text-cyan-700 block">↓</span>
+                            <div class="w-24 h-24 bg-cyan-200 border-2 border-cyan-500 flex items-center justify-center font-semibold text-cyan-900">OBJECT</div>
+                            <span class="text-6xl text-cyan-700 block">↑</span>
+                            <span class="text-lg font-bold text-cyan-800">High Pressure</span>
+                        </div>
+                        <div class="text-center">
+                            <span class="text-5xl text-emerald-500 block">↑</span>
+                            <!-- Simplified variable -->
+                            <span class="text-xl font-bold text-emerald-700">Net Buoyant<br>Force (F<sub>B</sub>)</span>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Section 3: Archimedes -->
+            <section id="archimedes" class="bg-white rounded-xl shadow-lg p-6 md:p-8 border-t-4 border-amber-500">
+                <h2 class="text-3xl font-bold text-amber-700 mb-4">3. Archimedes' "Eureka!" Moment</h2>
+                <p class="text-lg text-slate-600 mb-6">The Greek mathematician Archimedes discovered how to quantify this force. His principle is simple but powerful: <strong class="text-amber-800">The buoyant force (F<sub>B</sub>) on an object equals the weight of the fluid it displaces.</strong></p>
+                
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-8 items-center">
+                    <div class="bg-amber-50 rounded-lg p-6 shadow-inner">
+                        <h3 class="text-xl font-semibold text-amber-800 mb-3">The Buoyancy Equation</h3>
+                        <p class="text-slate-600 mb-4">This lets us calculate the buoyant force based on the submerged volume (V<sub>sub</sub>) of an object.</p>
+                        <div class="p-4 bg-white rounded-lg shadow-sm text-center">
+                            <!-- Simplified formula -->
+                            <span class="text-2xl md:text-3xl font-bold text-amber-700 tracking-tight" style="font-family: 'Tinos', serif;">F<sub>B</sub> = p<sub>fluid</sub> &times; g &times; V<sub>sub</sub></span>
+                        </div>
+                        <ul class="text-left text-slate-600 mt-4 space-y-1 text-sm">
+                            <li><span class="font-semibold text-amber-900">F<sub>B</sub></span> = Buoyant Force (Newtons)</li>
+                            <li><span class="font-semibold text-amber-900" style="font-family: 'Tinos', serif;">p<sub>fluid</sub></span> = Fluid Density (kg/m³)</li>
+                            <li><span class="font-semibold text-amber-900">g</span> = Gravity (9.8 m/s²)</li>
+                            <li><span class="font-semibold text-amber-900">V<sub>sub</sub></span> = Submerged Volume (m³)</li>
+                        </ul>
+                    </div>
+                    <div>
+                        <h3 class="text-xl font-semibold text-center mb-4">The Battle of Forces</h3>
+                        <p class="text-base text-slate-600 mb-4 text-center">An object sinks if its weight is greater than the buoyant force. It floats if its weight is less than or equal to the buoyant force.</p>
+                        <div class="relative w-full h-80 md:h-96 max-w-2xl mx-auto">
+                            <canvas id="archimedesChart"></canvas>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Section 4: Float or Sink -->
+            <section id="float-or-sink" class="bg-white rounded-xl shadow-lg p-6 md:p-8 border-t-4 border-red-600">
+                <h2 class="text-3xl font-bold text-red-700 mb-4">4. Float or Sink? The Density Rule</h2>
+                <p class="text-lg text-slate-600 mb-6">The battle between weight and buoyancy is ultimately decided by density. Density is the "stuff" (mass) packed into a certain space (volume). The rule is simple:
+                <ul class="list-disc list-inside text-lg text-slate-600 space-y-2 my-4" style="font-family: 'Tinos', serif;">
+                    <!-- Simplified density rules -->
+                    <li>If p<sub>obj</sub> > p<sub>fluid</sub>, the object <strong>SINKS</strong>.</li>
+                    <li>If p<sub>obj</sub> < p<sub>fluid</sub>, the object <strong>FLOATS</strong>.</li>
+                    <li>If p<sub>obj</sub> = p<sub>fluid</sub>, the object has <strong>NEUTRAL BUOYANCY</strong> (it hovers).</li>
+                </ul>
+                </p>
+
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-8 items-center">
+                    <div>
+                        <h3 class="text-xl font-semibold text-center mb-4">Density Ladder (in g/cm³)</h3>
+                        <p class="text-base text-slate-600 mb-4 text-center">Let's compare the densities of common materials to water (1.0 g/cm³).</p>
+                        <div class="relative w-full h-80 md:h-96 max-w-2xl mx-auto">
+                            <canvas id="densityChart"></canvas>
+                        </div>
+                    </div>
+                    <div class="space-y-6">
+                        <h3 class="text-2xl font-semibold text-red-700 text-center">The Ship Paradox... SOLVED!</h3>
+                        <div class="bg-red-50 border border-red-200 rounded-lg p-6 shadow-md text-center">
+                            <!-- Removed emoji symbol -->
+                            <h4 class="text-xl font-bold text-red-800 mb-2">The Steel Spanner</h4>
+                            <p class="text-red-700" style="font-family: 'Tinos', serif;">A solid block of steel (p ≈ 8.0) is much denser than water (p = 1.0). Its weight easily wins the battle. <strong class="font-semibold">It Sinks!</strong></p>
+                        </div>
+                        <div class="bg-green-50 border border-green-200 rounded-lg p-6 shadow-md text-center">
+                            <!-- Removed emoji symbol -->
+                            <h4 class="text-xl font-bold text-green-800 mb-2">The Steel Ship</h4>
+                            <p class="text-green-700">A ship is hollow and filled with air. Its <strong class="font-semibold">AVERAGE DENSITY</strong> (total mass / total volume) is less than water. The buoyant force wins. <strong class="font-semibold">It Floats!</strong></p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+            
+            <!-- Section 5: Applications -->
+            <section id="applications" class="bg-white rounded-xl shadow-lg p-6 md:p-8 border-t-4 border-emerald-600">
+                <h2 class="text-3xl font-bold text-emerald-700 mb-4">5. Buoyancy in Action</h2>
+                <p class="text-lg text-slate-600 mb-6">This principle is everywhere, from engineering marvels to our own bodies. Here are a few examples of controlling buoyancy.</p>
+                <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-6">
+                    <div class="bg-emerald-50 rounded-lg p-6 text-center shadow-inner">
+                        <!-- Removed emoji symbol -->
+                        <h3 class="text-xl font-semibold text-emerald-800 my-2">Submarines</h3>
+                        <p class="text-emerald-700">Submarines use ballast tanks. To dive, they flood the tanks with water, increasing their average density. To surface, they force the water out with compressed air, decreasing it.</p>
+                    </div>
+                    <div class="bg-emerald-50 rounded-lg p-6 text-center shadow-inner">
+                        <!-- Removed emoji symbol -->
+                        <h3 class="text-xl font-semibold text-emerald-800 my-2">Helium Balloons</h3>
+                        <p class="text-emerald-700">Archimedes' Principle also works in gases. Helium is much less dense than the "fluid" of the air around it, so the buoyant force from the displaced air pushes it up.</p>
+                    </div>
+                    <div class="bg-emerald-50 rounded-lg p-6 text-center shadow-inner">
+                        <!-- Removed emoji symbol -->
+                        <h3 class="text-xl font-semibold text-emerald-800 my-2">Swimming</h3>
+                        <p class="text-emerald-700">When you take a deep breath, your chest expands. This increases your volume, makes you displace more water, and increases your buoyant force, helping you float easier.</p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Section 6: Problems -->
+            <section id="problems" class="bg-white rounded-xl shadow-lg p-6 md:p-8 border-t-4 border-purple-600">
+                <h2 class="text-3xl font-bold text-purple-700 mb-4">6. Test Your Knowledge: Case Studies</h2>
+                <p class="text-lg text-slate-600 mb-6">Let's apply these formulas to the problems from your study note. Here's a breakdown of the creative "Raft" problem.</p>
+                
+                <div class="bg-purple-50 rounded-lg p-6 shadow-inner">
+                    <h3 class="text-2xl font-semibold text-purple-800 mb-3">Creative Problem: How to Build a Raft</h3>
+                    <p class="text-slate-600 mb-4">You have logs (100 kg), yourself (55 kg), and a friend (65 kg). What's the minimum total volume (V) the logs need to *just* float (fully submerged) in fresh water?</p>
+                    
+                    <div class="bg-white rounded-lg p-4 shadow-sm">
+                        <h4 class="font-semibold text-purple-700">Step 1: Find Total Weight (W<sub>total</sub>)</h4>
+                        <p class="text-sm text-slate-600">First, find the total mass and its weight. This is the downward force we need to beat.</p>
+                        <!-- Simplified formulas in pre tag -->
+                        <pre class="bg-slate-100 p-3 rounded-md text-sm overflow-x-auto mt-2 text-slate-700">
+m<sub>total</sub> = 100 kg + 55 kg + 65 kg = 220 kg
+W<sub>total</sub> = m<sub>total</sub> &times; g = 220 kg &times; 9.8 m/s² = 2156 N</pre>
+                    </div>
+                    
+                    <div class="my-4 text-center font-bold text-purple-600 text-2xl">↓</div>
+
+                    <div class="bg-white rounded-lg p-4 shadow-sm">
+                        <h4 class="font-semibold text-purple-700">Step 2: Set Forces Equal</h4>
+                        <p class="text-sm text-slate-600">To *just* float, the upward buoyant force (F<sub>B</sub>) must exactly balance the total downward weight (W<sub>total</sub>).</p>
+                        <pre class="bg-slate-100 p-3 rounded-md text-sm overflow-x-auto mt-2 text-slate-700">F<sub>B</sub> = W<sub>total</sub> = 2156 N</pre>
+                    </div>
+                    
+                    <div class="my-4 text-center font-bold text-purple-600 text-2xl">↓</div>
+
+                    <div class="bg-white rounded-lg p-4 shadow-sm">
+                        <h4 class="font-semibold text-purple-700">Step 3: Solve for Volume (V)</h4>
+                        <p class="text-sm text-slate-600">Use the buoyancy formula (F<sub>B</sub> = p<sub>water</sub> &times; g &times; V<sub>raft</sub>) and solve for the unknown volume.</p>
+                        <pre class="bg-slate-100 p-3 rounded-md text-sm overflow-x-auto mt-2 text-slate-700">
+2156 N = 1000 kg/m³ &times; 9.8 m/s² &times; V<sub>raft</sub>
+2156 = 9800 &times; V<sub>raft</sub>
+V<sub>raft</sub> = 2156 / 9800</pre>
+                    </div>
+                    
+                    <div class="my-4 text-center font-bold text-purple-600 text-2xl">↓</div>
+
+                    <div class="bg-purple-100 rounded-lg p-4 shadow-md text-center">
+                        <h4 class="font-semibold text-purple-800">Final Answer</h4>
+                        <p class="text-3xl font-bold text-purple-700 mt-2">V<sub>raft</sub> = 0.22 m³</p>
+                        <p class="text-purple-600 mt-1">The logs must have a minimum total volume of 0.22 cubic meters.</p>
+                    </div>
+                </div>
+            </section>
+
+        </main>
+        
+        <footer class="text-center mt-12 py-6 border-t border-slate-300">
+            <p class="text-slate-500">An infographic based on the Grade 8 Science study note for buoyancy and liquid pressure.</p>
+        </footer>
+    </div>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            
+            // Set default font for charts
+            Chart.defaults.font.family = "'Tinos', serif";
+            Chart.defaults.font.size = 14;
+
+            function wrapLabel(label) {
+                if (label.length <= 16) return label;
+                const words = label.split(' ');
+                let lines = [];
+                let currentLine = '';
+                for (const word of words) {
+                    if ((currentLine + word).length > 16 && currentLine.length > 0) {
+                        lines.push(currentLine.trim());
+                        currentLine = word + ' ';
+                    } else {
+                        currentLine += word + ' ';
+                    }
+                }
+                lines.push(currentLine.trim());
+                return lines;
+            }
+
+            const tooltipCallback = {
+                plugins: {
+                    tooltip: {
+                        bodyFont: { family: "'Tinos', serif" },
+                        titleFont: { family: "'Tinos', serif" },
+                        callbacks: {
+                            title: function(tooltipItems) {
+                                const item = tooltipItems[0];
+                                let label = item.chart.data.labels[item.dataIndex];
+                                if (Array.isArray(label)) {
+                                    return label.join(' ');
+                                } else {
+                                    return label;
+                                }
+                            }
+                        }
+                    }
+                }
+            };
+
+            const archimedesCtx = document.getElementById('archimedesChart')?.getContext('2d');
+            if (archimedesCtx) {
+                const archimedesLabels = ['Sinking Object (Spanner)', 'Floating Object (Wood)'].map(wrapLabel);
+                new Chart(archimedesCtx, {
+                    type: 'bar',
+                    data: {
+                        labels: archimedesLabels,
+                        datasets: [
+                            {
+                                label: 'Object Weight (Downward)',
+                                data: [100, 70],
+                                backgroundColor: 'rgba(239, 68, 68, 0.7)',
+                                borderColor: 'rgba(239, 68, 68, 1)',
+                                borderWidth: 1
+                            },
+                            {
+                                label: 'Buoyant Force (Upward)',
+                                data: [20, 70],
+                                backgroundColor: 'rgba(59, 130, 246, 0.7)',
+                                borderColor: 'rgba(59, 130, 246, 1)',
+                                borderWidth: 1
+                            }
+                        ]
+                    },
+                    options: {
+                        maintainAspectRatio: false,
+                        responsive: true,
+                        ...tooltipCallback,
+                        scales: {
+                            y: {
+                                beginAtZero: true,
+                                title: {
+                                    display: true,
+                                    text: 'Force (Comparative)',
+                                    font: { family: "'Roboto Slab', serif", size: 16 }
+                                },
+                                ticks: { font: { family: "'Tinos', serif" } }
+                            },
+                            x: {
+                                ticks: { font: { family: "'Tinos', serif" } }
+                            }
+                        },
+                        plugins: {
+                            ...tooltipCallback.plugins,
+                            legend: {
+                                labels: { font: { family: "'Tinos', serif" } }
+                            }
+                        }
+                    }
+                });
+            }
+
+            const densityCtx = document.getElementById('densityChart')?.getContext('2d');
+            if (densityCtx) {
+                new Chart(densityCtx, {
+                    type: 'bar',
+                    data: {
+                        labels: ['Wood', 'Water (Fresh)', 'Steel', 'Gold'],
+                        datasets: [{
+                            label: 'Density in g/cm³',
+                            data: [0.7, 1.0, 8.0, 19.0],
+                            backgroundColor: [
+                                'rgba(34, 197, 94, 0.7)',
+                                'rgba(59, 130, 246, 0.7)',
+                                'rgba(239, 68, 68, 0.7)',
+                                'rgba(245, 158, 11, 0.7)'
+                            ],
+                            borderColor: [
+                                'rgba(34, 197, 94, 1)',
+                                'rgba(59, 130, 246, 1)',
+                                'rgba(239, 68, 68, 1)',
+                                'rgba(245, 158, 11, 1)'
+                            ],
+                            borderWidth: 1
+                        }]
+                    },
+                    options: {
+                        indexAxis: 'y',
+                        maintainAspectRatio: false,
+                        responsive: true,
+                        ...tooltipCallback,
+                        plugins: {
+                            ...tooltipCallback.plugins,
+                            legend: {
+                                display: false
+                            }
+                        },
+                        scales: {
+                            x: {
+                                beginAtZero: true,
+                                title: {
+                                    display: true,
+                                    text: 'Density (g/cm³)',
+                                    font: { family: "'Roboto Slab', serif", size: 16 }
+                                },
+                                ticks: { font: { family: "'Tinos', serif" } }
+                            },
+                            y: {
+                                ticks: { font: { family: "'Tinos', serif" } }
+                            }
+                        }
+                    }
+                });
+            }
+
+        });
+    </script>
+</body>
+</html>
